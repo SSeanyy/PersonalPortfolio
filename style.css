@@ -425,6 +425,14 @@ section{ padding: 72px 0; }
   width: 950px;
   margin-bottom: 8px;
 }
+.project-graphic {
+  display: inline-block;
+  vertical-align: top;
+  border-radius: 10px;
+  width: 500px;
+  height: 700px;
+  margin: 0 10px 8px 0;
+}
 .project-body{
   display: grid;
   grid-template-columns: 140px 1fr;
